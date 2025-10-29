@@ -1,0 +1,20 @@
+{
+  "name": "inventory-backend-chile",
+  "version": "1.0.0",
+  "description": "Backend para Asistente Inteligente de Inventarios - PYMES Chile",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5",
+    "multer": "1.4.5-lts.1",
+    "pdfkit": "^0.13.0",
+    "csv-parser": "^3.0.0",
+    "uuid": "^9.0.0",
+    "date-fns": "^2.29.3"
+  }
+}
